@@ -1,0 +1,10 @@
+{
+  "slug": "patseek-patent-search",
+  "name": "Patseek-专利检索和技术情报",
+  "version": "1.9.2",
+  "source": "skillhub",
+  "iconSource": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/511833/8783176d703b489ba9bfd40c509f424d.png",
+  "iconDownloadedFrom": "https://skillhub-1388575217.cos.accelerate.myqcloud.com/skill-icons/uploads/511833/8783176d703b489ba9bfd40c509f424d.png",
+  "installedContentHash": "sha256:04d32ff2ae0510d89ab4719e98aa691c86d894f0c67475bdf3bbdda72813c824",
+  "iconLocalPath": "/Users/wayne/.workbuddy/skills/patseek-patent-search/_icon.png"
+}
